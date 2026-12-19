@@ -63,6 +63,9 @@ h3{font-size:1.1rem;margin:1.6rem 0 .6rem}
 .membership-list li{position:relative;padding-left:1.15rem;color:var(--muted)}
 .membership-list li::before{content:"";position:absolute;left:0;top:.82em;width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 0 3px var(--green-soft)}
 .membership-list a{color:var(--text);font-weight:600}
+#contact .contact-note{color:var(--muted);margin-top:.5rem}
+#contact-links{margin-top:.75rem}
+#contact-links .contact-email{padding:.35rem 1rem}
 .filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem}
 .filters button{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.2rem 1rem;font-size:.9rem}
 .filters button.on{background:var(--green);border-color:var(--green);color:var(--ink);font-weight:600}

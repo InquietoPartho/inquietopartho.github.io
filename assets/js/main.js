@@ -170,9 +170,11 @@
       var n = fill ? "cv" : CI[label.toLowerCase()];
       return h("a", { class: "chip" + (fill ? " fill" : ""), href: url }, n ? ico(n) : null, label);
     }
-    if (site.cv) { $("#hero-links").append(chip("Download CV", site.cv, true)); $("#contact-links").append(chip("Download CV", site.cv, true)); }
-    site.links.forEach(function (l) { $("#hero-links").append(chip(l.label, l.url)); $("#contact-links").append(chip(l.label, l.url)); });
-    if (site.email) $("#contact-links").append(chip("Email", "mailto:" + site.email));
+    if (site.cv) $("#hero-links").append(chip("Download CV", site.cv, true));
+    site.links.forEach(function (l) { $("#hero-links").append(chip(l.label, l.url)); });
+    if (site.email) {
+      $("#contact-links").append(h("a", { class: "chip contact-email", href: "mailto:" + site.email, "aria-label": "Email " + site.name }, ico("mail"), site.email));
+    }
     $("#quote").textContent = "“" + site.quote + "”";
     site.news.concat(site.news).forEach(function (n) { $("#news").append(h("span", { text: n })); });
     site.about.forEach(function (a) { $("#about-body").append(h("p", {}, a.lead ? h("b", { text: a.lead }) : null, a.text)); });
