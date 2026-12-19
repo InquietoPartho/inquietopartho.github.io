@@ -1,0 +1,199 @@
+{
+  "name": "Pijush Kanti Roy Partho",
+  "role": "Undergraduate Researcher · Biomedical Imaging and Explainable AI",
+  "affiliation": "B.Sc. (Eng.) in Electronics and Communication Engineering, HSTU",
+  "location": "Dinajpur, Bangladesh",
+  "photo": "assets/images/Gallery/profile.jpg",
+  "cv": "assets/pdfs/cv.pdf",
+  "quote": "Rigorous methods, transparent models, and reproducible results are foundational to trustworthy AI in medicine.",
+  "myNames": [
+    "Pijush Kanti Roy Partho",
+    "P. K. Roy Partho",
+    "P. K. R. Partho",
+    "Partho, Pijush Kanti Roy",
+    "Partho, P. K. R."
+  ],
+  "links": [
+    {
+      "label": "Scholar",
+      "url": "https://scholar.google.com/citations?user=4y4xiVcAAAAJ&hl=en"
+    },
+    {
+      "label": "ORCID",
+      "url": "https://orcid.org/0009-0006-9343-3551"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/InquietoPartho"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://linkedin.com/in/urslovelypartho"
+    }
+  ],
+  "news": [
+    "LCC-Net published in Applied Computational Intelligence and Soft Computing (Wiley, 2026)",
+    "ADV-SVM published in Applied Computational Intelligence and Soft Computing (Wiley, 2026)",
+    "Optik paper on a mid-infrared refractive index sensor published (Elsevier, Q2)",
+    "Federated fetal health paper accepted at INTCOM 2026, Prague",
+    "Joint Secretary, IEEE Photonics Society HSTU Student Branch (Jan 2026)"
+  ],
+  "about": [
+    {
+      "text": "I am an Electronics and Communication Engineering undergraduate at Hajee Mohammad Danesh Science and Technology University (HSTU), Bangladesh. I develop explainable machine learning and deep learning methods for biomedical and radiological image analysis. My aim is clinical decision support that is accurate, interpretable and trustworthy."
+    },
+    {
+      "lead": "Research interests.",
+      "text": "My interests are biomedical imaging, radiology and explainable AI. I study data-driven, interpretable approaches that can improve diagnostic accuracy and support personalized, trustworthy healthcare."
+    },
+    {
+      "lead": "Technical expertise.",
+      "text": "I mainly work in Python, C++ and Java. My machine learning toolkit covers classical ML, CNNs and ensemble learning, with explainability through SHAP, Grad-CAM and LIME. I build with PyTorch, TensorFlow, Scikit-learn, Streamlit, Flask, Docker, Git and Google Colab."
+    }
+  ],
+  "experience": [
+    {
+      "when": "Jan 2026 to present",
+      "title": "Joint Secretary",
+      "text": "IEEE Photonics Society, HSTU Student Branch Chapter"
+    },
+    {
+      "when": "Jun 2024 to present",
+      "title": "Co-Founder",
+      "text": "AI Extension"
+    },
+    {
+      "when": "Academic service",
+      "title": "Trainer",
+      "text": "Microsoft Learn Student Ambassadors Bangladesh. Sessions on Git, GitHub and VS Code."
+    }
+  ],
+  "education": [
+    {
+      "when": "Expected 2027",
+      "degree": "B.Sc. (Engineering) in Electronics and Communication Engineering",
+      "school": "Hajee Mohammad Danesh Science and Technology University, Bangladesh",
+      "note": "CGPA 3.78 / 4.00 (after 6 semesters)"
+    },
+    {
+      "when": "2020",
+      "degree": "Higher Secondary Certificate (HSC)",
+      "school": "Hamdard Public College, Dhaka, Bangladesh",
+      "note": "GPA 5.00 / 5.00"
+    }
+  ],
+  "awards": [
+    {
+      "title": "Dean’s Award for Academic Excellence",
+      "text": "Department of Electronics and Communication Engineering, HSTU."
+    },
+    {
+      "title": "President’s Scout Award",
+      "text": "Highest national scouting honor, conferred by the President of the People’s Republic of Bangladesh."
+    },
+    {
+      "title": "Community Development Award (Scouts)",
+      "text": "National-level award conferred by the Prime Minister of Bangladesh for leadership and community service."
+    },
+    {
+      "title": "National Champion",
+      "text": "National Child and Youth Programming Contest, 2018."
+    }
+  ],
+  "email": "pijushkantiroy2040@gmail.com",
+  "groups": [
+    {
+      "id": "journal",
+      "title": "Journal Articles"
+    },
+    {
+      "id": "review",
+      "title": "Journal Manuscripts Under Review"
+    },
+    {
+      "id": "chapter",
+      "title": "Book Chapters"
+    },
+    {
+      "id": "conference",
+      "title": "Conference Proceedings"
+    }
+  ],
+  "projects": [
+    {
+      "title": "ADV Kernel: Adaptive Density–Variance Kernel for scikit-learn SVMs",
+      "text": "Open-source Python package (MIT license) and the companion implementation of ADV-SVM. Its scikit-learn compatible SVM classifier adapts the kernel bandwidth per sample using k-NN density and feature variance.",
+      "links": [
+        {
+          "label": "PyPI",
+          "url": "https://pypi.org/project/adv-kernel/",
+          "icon": "pypi"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/InquietoPartho/adv_kernel",
+          "icon": "code"
+        }
+      ]
+    },
+    {
+      "title": "BSO: Binary Snake Optimizer (bsopt)",
+      "text": "Open-source Python package (MIT license) and the feature-selection method behind Hype-BSO. It is a sigmoid-binarized adaptation of the Snake Optimizer for feature selection and other binary combinatorial problems.",
+      "links": [
+        {
+          "label": "PyPI",
+          "url": "https://pypi.org/project/bsopt/",
+          "icon": "pypi"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/InquietoPartho/bsopt",
+          "icon": "code"
+        }
+      ]
+    },
+    {
+      "title": "Real-Time Explainable Hypertension Prediction",
+      "text": "Clinical decision-support applications. HTXAI is a Flask API serving ensemble models trained on 26,083 samples and 14 attributes. Hype-BSO is a Streamlit app that classifies Normal, Stage 1 and Stage 2 hypertension, with per-patient SHAP plots.",
+      "links": [
+        {
+          "label": "HTXAI",
+          "url": "https://github.com/InquietoPartho/HTXAI",
+          "icon": "code"
+        },
+        {
+          "label": "Hype-BSO",
+          "url": "https://github.com/InquietoPartho/Hype-BSO",
+          "icon": "code"
+        }
+      ]
+    },
+    {
+      "title": "Dengue Diagnosis Predictor",
+      "text": "Deployed Streamlit app that uses a stacking-classifier ensemble to estimate dengue status from more than 18 hematological and demographic indicators. Each prediction comes with SHAP force plots.",
+      "links": [
+        {
+          "label": "Live app",
+          "url": "https://dengue-prediction-hstu.streamlit.app/",
+          "icon": "live"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/InquietoPartho/dengue-server",
+          "icon": "code"
+        }
+      ]
+    },
+    {
+      "title": "Plant Leaf Disease Detection with IoT and XAI",
+      "text": "Official implementation of the ICCIT 2024 paper. CNN models (InceptionV3, VGG16, EfficientNetB5) cover 38 disease classes across 14 plant species, with Grad-CAM and ESP32-CAM integration for low-cost field detection.",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/InquietoPartho/Plant-leaf-disease-detection-incorporating-IoT-and-deep-learning",
+          "icon": "code"
+        }
+      ]
+    }
+  ]
+}
