@@ -44,7 +44,7 @@
     return v.indexOf("%") > -1 ? dir + v : dir + encodeURIComponent(v);
   }
 
-  var site, myNames = [];
+  var site, myNames = [], activeFilter = "all";
 
   function bibtex(p) {
     if (p.bibtex) return p.bibtex;
@@ -144,10 +144,17 @@
     labels.forEach(function (l) {
       fb.append(h("button", { type: "button", "data-f": l[0], class: l[0] === "all" ? "on" : "", text: l[1], onclick: function () { filter(l[0]); } }));
     });
+    $("#pub-search").addEventListener("input", function () { filter(); });
   }
   function filter(f) {
-    [].forEach.call(document.querySelectorAll("#filters button"), function (b) { b.classList.toggle("on", b.dataset.f === f); });
-    [].forEach.call(document.querySelectorAll(".pub"), function (p) { p.style.display = f === "all" || p.dataset.s === f ? "" : "none"; });
+    if (f) activeFilter = f;
+    var query = $("#pub-search").value.trim().toLowerCase();
+    [].forEach.call(document.querySelectorAll("#filters button"), function (b) { b.classList.toggle("on", b.dataset.f === activeFilter); });
+    [].forEach.call(document.querySelectorAll(".pub"), function (p) {
+      var matchesFilter = activeFilter === "all" || p.dataset.s === activeFilter;
+      var matchesSearch = !query || p.textContent.toLowerCase().indexOf(query) !== -1;
+      p.style.display = matchesFilter && matchesSearch ? "" : "none";
+    });
     [].forEach.call(document.querySelectorAll(".group"), function (g) {
       g.style.display = [].some.call(g.querySelectorAll(".pub"), function (p) { return p.style.display !== "none"; }) ? "" : "none";
     });
@@ -195,7 +202,7 @@
   }
 
   function init() {
-    var dark = false, saved = null, btn = $("#theme"), nav = $("#nav"), navToggle = $("#nav-toggle"), navLinks = $("#nav-links");
+    var dark = false, saved = null, btn = $("#theme"), nav = $("#nav"), navToggle = $("#nav-toggle"), navLinks = $("#nav-links"), topBtn = $("#back-to-top");
     function setMenuOpen(open) {
       navLinks.classList.toggle("open", open);
       navToggle.setAttribute("aria-expanded", open ? "true" : "false");
@@ -206,6 +213,10 @@
     function apply() { document.documentElement.setAttribute("data-theme", dark ? "dark" : "light"); btn.setAttribute("aria-label", dark ? "Switch to light mode" : "Switch to dark mode"); }
     apply();
     btn.onclick = function () { dark = !dark; apply(); try { localStorage.setItem("theme", dark ? "dark" : "light"); } catch (e) {} };
+    function updateBackToTop() { topBtn.classList.toggle("visible", window.scrollY > 400); }
+    topBtn.onclick = function () { window.scrollTo(0, 0); };
+    window.addEventListener("scroll", updateBackToTop, { passive: true });
+    updateBackToTop();
     navToggle.onclick = function () { setMenuOpen(navToggle.getAttribute("aria-expanded") !== "true"); };
     navLinks.addEventListener("click", function (e) {
       if (e.target.closest("a.l")) setMenuOpen(false);
