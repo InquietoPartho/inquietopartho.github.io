@@ -183,7 +183,12 @@
       $("#contact-links").append(h("a", { class: "chip contact-email", href: "mailto:" + site.email, "aria-label": "Email " + site.name }, ico("mail"), site.email));
     }
     $("#quote").textContent = "“" + site.quote + "”";
-    site.news.concat(site.news).forEach(function (n) { $("#news").append(h("span", { text: n })); });
+    site.news.concat(site.news).forEach(function (n) {
+      $("#news").append(h("span", { class: "news-item" },
+        h("svg", { viewBox: "0 0 24 24", "aria-hidden": "true" },
+          h("path", { d: "m12 3 1.7 5.3L19 10l-5.3 1.7L12 17l-1.7-5.3L5 10l5.3-1.7L12 3zm7 12 .8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z" })),
+        h("span", { text: n })));
+    });
     site.about.forEach(function (a) { $("#about-body").append(h("p", {}, a.lead ? h("b", { text: a.lead }) : null, a.text)); });
     site.projects.forEach(function (p) { $("#projects-list").append(row("", p.title, p.text, p.links)); });
     site.experience.forEach(function (e) { $("#experience-list").append(h("div", {}, h("span", { class: "when", text: e.when }), h("b", { text: e.title }), h("p", { text: e.text }))); });
