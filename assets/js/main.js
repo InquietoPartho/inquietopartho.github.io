@@ -182,7 +182,6 @@
     if (site.email) {
       $("#contact-links").append(h("a", { class: "chip contact-email", href: "mailto:" + site.email, "aria-label": "Email " + site.name }, ico("mail"), site.email));
     }
-    $("#quote").textContent = "“" + site.quote + "”";
     site.news.concat(site.news).forEach(function (n) {
       $("#news").append(
         h("span", { class: "news-item", text: n }),

@@ -39,7 +39,6 @@ nav{position:relative;display:flex;align-items:center;gap:1.1rem;padding:.75rem 
 .chip{display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:.2rem .95rem;font-size:.9rem;text-decoration:none}
 .chip:hover{border-color:var(--green);background:var(--green-soft)}
 .chip.fill{background:var(--green);border-color:var(--green);color:var(--ink);font-weight:600;box-shadow:0 0 0 4px var(--green-soft)}
-.quote{margin-top:2rem;border-left:4px solid var(--green);padding:.4rem 1rem;color:var(--muted);font-style:italic}
 .news{border-block:1px solid var(--line);background:var(--alt);overflow:hidden;font-size:.93rem}
 .news .wrap{display:flex;align-items:center;gap:1rem;padding-block:.55rem;min-width:0}
 .news b{white-space:nowrap;background:var(--green);color:var(--ink);padding:0 .6rem;border-radius:6px;font-size:.8rem}
