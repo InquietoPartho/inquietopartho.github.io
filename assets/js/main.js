@@ -178,8 +178,14 @@
     site.about.forEach(function (a) { $("#about-body").append(h("p", {}, a.lead ? h("b", { text: a.lead }) : null, a.text)); });
     site.projects.forEach(function (p) { $("#projects-list").append(row("", p.title, p.text, p.links)); });
     site.experience.forEach(function (e) { $("#experience-list").append(h("div", {}, h("span", { class: "when", text: e.when }), h("b", { text: e.title }), h("p", { text: e.text }))); });
+    site.memberships.forEach(function (m) {
+      $("#memberships-list").append(h("li", {},
+        h("a", { href: m.url, target: "_blank", rel: "noopener", text: m.name }),
+        " — " + m.status + " · ",
+        h("a", { href: m.certificate, target: "_blank", rel: "noopener", text: "certificate" })));
+    });
     site.education.forEach(function (e) { $("#education-list").append(row(e.when, e.degree, e.school + " · " + e.note)); });
-    site.awards.forEach(function (a) { $("#awards-list").append(row("", a.title, a.text)); });
+    site.awards.forEach(function (a) { $("#awards-list").append(row("", a.title, a.text, a.links)); });
     $("#foot").textContent = "© " + new Date().getFullYear() + " " + site.name;
     var navLinks = $("#nav-links");
     [["about", "About"], ["research", "Research"], ["projects", "Projects"], ["experience", "Experience"], ["education", "Education"], ["awards", "Awards"], ["contact", "Contact"]]

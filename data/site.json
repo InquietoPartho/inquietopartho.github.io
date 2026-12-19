@@ -36,7 +36,7 @@
     "ADV-SVM published in Applied Computational Intelligence and Soft Computing (Wiley, 2026)",
     "Optik paper on a mid-infrared refractive index sensor published (Elsevier, Q2)",
     "Federated fetal health paper accepted at INTCOM 2026, Prague",
-    "Joint Secretary, IEEE Photonics Society HSTU Student Branch (Jan 2026)"
+    "Organizing Secretary, IEEE Computer Society HSTU Student Branch (Aug 2026)"
   ],
   "about": [
     {
@@ -53,9 +53,14 @@
   ],
   "experience": [
     {
-      "when": "Jan 2026 to present",
+      "when": "Aug 2026 to present",
+      "title": "Organizing Secretary",
+      "text": "IEEE Computer Society, HSTU Student Branch"
+    },
+    {
+      "when": "Dec 2025 to Dec 2026",
       "title": "Joint Secretary",
-      "text": "IEEE Photonics Society, HSTU Student Branch Chapter"
+      "text": "IEEE Photonics Society, HSTU Student Branch"
     },
     {
       "when": "Jun 2024 to present",
@@ -66,6 +71,20 @@
       "when": "Academic service",
       "title": "Trainer",
       "text": "Microsoft Learn Student Ambassadors Bangladesh. Sessions on Git, GitHub and VS Code."
+    }
+  ],
+  "memberships": [
+    {
+      "name": "Institute of Electrical and Electronics Engineers (IEEE)",
+      "url": "https://www.ieee.org/",
+      "status": "Student Member in good standing through December 2026",
+      "certificate": "assets/certificates/IEEE%20Membership%20Certificate.pdf"
+    },
+    {
+      "name": "IEEE Photonics Society",
+      "url": "https://ieeephotonics.org/",
+      "status": "Student Member",
+      "certificate": "assets/certificates/IEEE%20Photonics%20Society%20Member%20Certificate.pdf"
     }
   ],
   "education": [
@@ -89,11 +108,33 @@
     },
     {
       "title": "President’s Scout Award",
-      "text": "Highest national scouting honor, conferred by the President of the People’s Republic of Bangladesh."
+      "text": "Highest national scouting honor, conferred by the President of the People’s Republic of Bangladesh.",
+      "links": [
+        {
+          "label": "Certificate",
+          "url": "assets/certificates/PS_Certificate%20(2).pdf"
+        }
+      ]
     },
     {
       "title": "Community Development Award (Scouts)",
-      "text": "National-level award conferred by the Prime Minister of Bangladesh for leadership and community service."
+      "text": "National-level award conferred by the Prime Minister of Bangladesh for leadership and community service.",
+      "links": [
+        {
+          "label": "Certificate",
+          "url": "assets/certificates/community%20development%20award%20(2).pdf"
+        }
+      ]
+    },
+    {
+      "title": "Finalist, AI Hackathon 2025",
+      "text": "Recognized for creativity, collaboration, and innovation in applying artificial intelligence.",
+      "links": [
+        {
+          "label": "Certificate",
+          "url": "assets/certificates/AI%20Hackathon%202025%20Certificate-07_2.pdf"
+        }
+      ]
     },
     {
       "title": "National Champion",
