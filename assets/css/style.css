@@ -6,7 +6,7 @@
 --line:rgba(159,176,200,.26);--glow:rgba(74,222,128,.14);--shadow:0 8px 28px rgba(0,0,0,.4)}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:68px}
-body{font-family:"Noto Serif Bengali","Source Serif 4",Georgia,serif;background:var(--bg);color:var(--text);line-height:1.75;font-size:1.05rem}
+body{font-family:"Anek Bangla",sans-serif;font-optical-sizing:auto;font-variation-settings:"wdth" 100;background:var(--bg);color:var(--text);line-height:1.75;font-size:1.05rem}
 body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(720px 380px at 10% -5%,var(--glow),transparent 70%),radial-gradient(520px 300px at 96% 6%,var(--glow),transparent 70%)}
 a{color:var(--text);text-decoration:underline;text-decoration-color:var(--green);text-underline-offset:3px}
 a:hover{background:var(--green-soft)}
