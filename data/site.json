@@ -65,11 +65,6 @@
       "when": "Jun 2024 to present",
       "title": "Co-Founder",
       "text": "AI Extension"
-    },
-    {
-      "when": "Academic service",
-      "title": "Trainer",
-      "text": "Microsoft Learn Student Ambassadors Bangladesh. Sessions on Git, GitHub and VS Code."
     }
   ],
   "memberships": [
@@ -89,8 +84,11 @@
   "academicService": [
     {
       "title": "Hands-on Workshop on Machine Learning with Python",
-      "period": "3 days · October 1–4, 2026",
-      "host": "Hosted by IEEE Computer Society HSTU Student Branch"
+      "description": "3 days · October 1–4, 2026 · Hosted by IEEE Computer Society HSTU Student Branch"
+    },
+    {
+      "title": "Trainer",
+      "description": "Microsoft Learn Student Ambassadors Bangladesh · Sessions on Git, GitHub and VS Code"
     }
   ],
   "education": [

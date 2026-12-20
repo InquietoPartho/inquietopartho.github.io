@@ -201,7 +201,7 @@
     site.academicService.forEach(function (s) {
       $("#academic-service-list").append(h("li", {},
         h("b", { text: s.title }),
-        " — " + s.period + ". " + s.host + "."));
+        " — " + s.description + "."));
     });
     site.education.forEach(function (e) { $("#education-list").append(row(e.when, e.degree, e.school + " · " + e.note)); });
     site.awards.forEach(function (a) { $("#awards-list").append(row("", a.title, a.text, a.links)); });
