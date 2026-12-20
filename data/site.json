@@ -86,6 +86,13 @@
       "certificate": "assets/certificates/IEEE%20Photonics%20Society%20Member%20Certificate.pdf"
     }
   ],
+  "academicService": [
+    {
+      "title": "Hands-on Workshop on Machine Learning with Python",
+      "period": "3 days · October 1–4, 2026",
+      "host": "Hosted by IEEE Computer Society HSTU Student Branch"
+    }
+  ],
   "education": [
     {
       "when": "Expected 2027",
